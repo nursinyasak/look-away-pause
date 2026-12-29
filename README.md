@@ -48,6 +48,6 @@ Uygulama penceresi seçiliyken:
 
 ## Geliştirme fikirleri
 
-- [ ] Tarayıcı eklentisi
-- [ ] Ayarlanabilir eşikler
-- [ ] Doğruluk testleri
+-  Tarayıcı eklentisi
+-  Ayarlanabilir eşikler
+-  Doğruluk testleri
