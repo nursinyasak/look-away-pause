@@ -2,7 +2,7 @@
 
 Dizi ya da film izlerken ekrana bakmadığınızda tarayıcıdaki videoyu durduran, geri baktığınızda devam ettiren Python uygulaması.
 
-## Nasıl çalışır?
+## Nasıl çalışır? 
 
     Kamera → Yüz analizi → Baş yönü ve gözler → Gecikmeli karar → Videoyu durdur / devam ettir
 
