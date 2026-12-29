@@ -1,0 +1,5 @@
+face_landmarker.task
+*.part
+__pycache__/
+venv/
+extension/
